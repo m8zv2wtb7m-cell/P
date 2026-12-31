@@ -95,6 +95,7 @@ function typeset(){
 function showPrint(step){
  index=(index+step+deck.length)%deck.length;elapsed=0;
  const [label,font,size,tint]=deck[index];
+ type.style.color=tint;
  type.textContent=label+'.';
  type.style.fontFamily='"'+font+'",var(--body)';
  type.style.fontWeight=font==='Saira Extra Condensed'||font==='Anybody'?900:font==='Fraunces'?800:400;
